@@ -1,0 +1,13 @@
+{
+  "repo": "BatmanACiOS",
+  "revision": "f3aedea3c3f7298ce85ef14ec943edbcc1e0ef6a",
+  "title": "Batman: Arkham City Game of the Year Edition",
+  "disc": "1",
+  "media": "5D278B66",
+  "files": [
+    {
+      "path": "default.xex",
+      "sha256": "41a227c9f628bec11994e007ead7d4aa5bb72822ba21aae92e32c55f66fb9d5a"
+    }
+  ]
+}
